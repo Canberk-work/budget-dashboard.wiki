@@ -80,6 +80,7 @@ This will create the following default folder and files: <br>
 * **models.py:** where you will store the application's data models.
 * **tests.py:** where you can store test functions to test your code.
 * **views.py** where you have functions that handle requests and return responses.
+* **migrations:** this directory stores database specific information as it relates to the models
 
 
 
