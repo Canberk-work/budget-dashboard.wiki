@@ -8,12 +8,12 @@ This is my first Django project, so I've used here to record my steps. Also, oth
 ### Step 1 - Environments
 I've used anaconda and conda environments to create and manage environments. If you do not have anaconda installed, you can get it from here: [Anaconda download](https://www.anaconda.com/distribution/)
 
-Navigate to the folder you would like to create your project in and type 
+Navigate to the folder you would like to create your project in and type <br>
 `conda create --name YOURAPPNAME django` 
 
-Then you can activate the environment with `activate YOURAPPNAME`. When you want to work on another project, you can deactivate by typing `deactivate YOURAPPNAME`. Click for more information on [conda environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
+Then you can activate the environment with `activate YOURAPPNAME`. When you want to work on another project, you can deactivate by typing `deactivate YOURAPPNAME`. Click for more information on [conda environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
-When you are in your environment, to install django, type
+When you are in your environment, to install django, type <br>
 `conda install django`
 
 
