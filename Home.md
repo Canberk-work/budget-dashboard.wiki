@@ -21,7 +21,7 @@ After activating your environment, type <br>
 `django-admin startproject YOURPROJECTNAME` <br>
 
 This will create a folder structure like this: 
-![Initial default project setup](documentation/images/create_project_output.PNG)
+![Initial default project setup](/documentation/images/create_project_output.PNG)
 
 
 
