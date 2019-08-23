@@ -31,8 +31,9 @@ The solution to the error is kinda self-explanatory in the name, and a Google se
 `conda install -c anaconda sqlparse`
 
 And then you type again <br>
-`django-admin startproject YOURPROJECTNAME` <br>
+`django-admin startproject YOURPROJECTNAME` <br><br><br><br>
 
+#### Explanation of the files
 
 
 
