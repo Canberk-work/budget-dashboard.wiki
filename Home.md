@@ -23,6 +23,13 @@ After activating your environment, type <br>
 This will create a folder structure like this: 
 ![Initial default project setup](/documentation/images/create_project_output.PNG)
 
+When I first attempted to start the project, I ran into the following error: <br>
+`ModuleNotFoundError: No module named 'sqlparse'` <br>
 
+The solution to the error is kinda self-explanatory in the name, and a Google search yielded a solution fast. I solved it by typing: <br>
+`conda install -c anaconda sqlparse`
+
+And then you type again <br>
+`django-admin startproject YOURPROJECTNAME` <br>
 
 
