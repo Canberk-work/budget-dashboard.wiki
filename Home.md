@@ -34,6 +34,10 @@ And then you type again <br>
 `django-admin startproject YOURPROJECTNAME` <br><br><br><br>
 
 #### Explanation of the files
-
+* __init__.py: blank Python script that due to its special name lets Python know that this directory can be treated as a package.
+* settings.py: where you store all your project settings.
+* urls.py: where you store all your URL patterns (pages of your web-app) - includes RegEx, so learn about them
+* wsgi.py: acts as the web server gateway interface. Helps deploying the web-app to production.
+* manage.py: what you'll use a lot. Associates with many commands as you build the app. 
 
 
