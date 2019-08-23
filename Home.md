@@ -21,7 +21,7 @@ After activating your environment, type <br>
 `django-admin startproject YOURPROJECTNAME` <br>
 
 This will create a folder structure like this: 
-![Initial default project setup](/images/create_project_output.PNG)
+[[/images/create_project_output.PNG|Initial default project setup]]
 
 When I first attempted to start the project, I ran into the following error: <br>
 `ModuleNotFoundError: No module named 'sqlparse'` <br>
