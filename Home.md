@@ -40,4 +40,10 @@ And then you type again <br>
 * **wsgi.py:** acts as the web server gateway interface. Helps deploying the web-app to production.
 * **manage.py:** what you'll use a lot. Associates with many commands as you build the app. 
 
+#### Run your first app!
+Simply type <br>
+`python manage.py runserver` 
+When successful, you'll see the following: `Starting development server at http://127.0.0.1:8000/`. Go to that link and you should see something like this: <br>
+<img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/successful_start_first_project.PNG" align=left>
+
 
