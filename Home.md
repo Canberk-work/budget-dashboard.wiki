@@ -20,8 +20,9 @@ When you are in your environment, to install django, type <br>
 After activating your environment, type <br>
 `django-admin startproject YOURPROJECTNAME` <br>
 
-This will create a folder structure like this: 
-[[/images/create_project_output.PNG|Initial default project setup]]
+This will create a folder structure like this: <br>
+<img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/create_project_output.PNG" width=300px height=300px align=left>
+
 
 When I first attempted to start the project, I ran into the following error: <br>
 `ModuleNotFoundError: No module named 'sqlparse'` <br>
@@ -31,5 +32,7 @@ The solution to the error is kinda self-explanatory in the name, and a Google se
 
 And then you type again <br>
 `django-admin startproject YOURPROJECTNAME` <br>
+
+
 
 
