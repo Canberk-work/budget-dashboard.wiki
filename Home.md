@@ -23,7 +23,7 @@ After activating your environment, type <br>
 `django-admin startproject YOURPROJECTNAME` <br>
 
 This will create a folder structure like this: <br>
-<img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/create_project_output.PNG" width=300px height=300px align=left>
+<img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/create_project_output.PNG" width=220px height=220px align=left>
 
 
 When I first attempted to start the project, I ran into the following error: <br>
@@ -33,7 +33,7 @@ The solution to the error is kinda self-explanatory in the name, and a Google se
 `conda install -c anaconda sqlparse`
 
 And then you type again: <br>
-`django-admin startproject YOURPROJECTNAME` <br><br><br><br>
+`django-admin startproject YOURPROJECTNAME` <br>
 <br>
 #### Explanation of the files
 * **__init__.py:** blank Python script that due to its special name lets Python know that this directory can be treated as a package.
@@ -68,6 +68,20 @@ When successful, you'll see the following: `Starting development server at http:
 * **App:** created to perform a particular functionality for your entire web application, e.g. registration app, polling app, comments app, etc. You can then re-use them, or more importantly use the apps of other people.
 
 To create a simple application, type: <br>
-`python manage.py startapp YOURAPPNAME`
+`python manage.py startapp YOURAPPNAME` <br>
+
+This will create the following default folder and files: <br>
+
+<img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/new_app_default_creation.PNG" align=left>
+#### Explanation of the files
+* **__init__.py:** blank Python script that due to its special name lets Python know that this directory can be treated as a package.
+* **admin.py:** you can register your models here which Django will then use them with Django's admin interface.
+* **apps.py:** you can place application specific configurations here.
+* **models.py:** where you will store the application's data models.
+* **tests.py:** where you can store test functions to test your code.
+* **views.py** where you have functions that handle requests and return responses.
+
+
+
 
 
