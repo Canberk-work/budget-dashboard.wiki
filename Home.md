@@ -30,7 +30,7 @@ When I first attempted to start the project, I ran into the following error: <br
 The solution to the error is kinda self-explanatory in the name, and a Google search yielded a solution fast. I solved it by typing: <br>
 `conda install -c anaconda sqlparse`
 
-And then you type again <br>
+And then you type again: <br>
 `django-admin startproject YOURPROJECTNAME` <br><br><br><br>
 
 #### Explanation of the files
@@ -41,9 +41,10 @@ And then you type again <br>
 * **manage.py:** what you'll use a lot. Associates with many commands as you build the app. 
 
 #### Run your first app!
-Simply type <br>
-`python manage.py runserver` 
+Simply type: <br>
+`python manage.py runserver` <br>
 When successful, you'll see the following: `Starting development server at http://127.0.0.1:8000/`. Go to that link and you should see something like this: <br>
 <img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/successful_start_first_project.PNG" align=left>
 
+### Interlude - Adding an app to you project
 
