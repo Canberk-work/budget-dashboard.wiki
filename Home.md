@@ -16,5 +16,13 @@ Then you can activate the environment with `activate YOURAPPNAME`. When you want
 When you are in your environment, to install django, type <br>
 `conda install django`
 
+### Step 2 - Creating a django project
+After activating your environment, type <br>
+`django-admin startproject YOURPROJECTNAME` <br>
+
+This will create a folder structure like this: 
+![Initial default project setup](documentation/images/create_project_output.PNG)
+
+
 
 
