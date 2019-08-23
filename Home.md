@@ -4,15 +4,16 @@
 
 
 ## Setup & Learning
-This is my first Django project, so I've used here to record my steps. Also, others can use this guide to set-up their own Django project. It will include steps unrelated to the project itself, so skip it if you don't need to learn this bit. For customized names, I use ALLCAPS, which you should replace for your own project names. 
+This is my first Django project, so I've used here to record my steps. Also, others can use this guide to set-up their own Django project. It will include steps unrelated to the project itself, so skip it if you don't need to learn this bit. For customized names, I use ALLCAPS, which you should replace for your own project names. For learning, I followed [this course](https://www.udemy.com/python-and-django-full-stack-web-developer-bootcamp/). <br>
+
 
 ### Step 1 - Environments
-I've used anaconda and conda environments to create and manage environments. If you do not have anaconda installed, you can get it from here: [Anaconda download](https://www.anaconda.com/distribution/)
+I've used anaconda and conda environments to create and manage environments. If you do not have anaconda installed, you can get it from [here](https://www.anaconda.com/distribution/).
 
 Navigate to the folder you would like to create your project in and type <br>
-`conda create --name YOURAPPNAME django` 
+`conda create --name NAME django` 
 
-Then you can activate the environment with `activate YOURAPPNAME`. When you want to work on another project, you can deactivate by typing `deactivate YOURAPPNAME`. Click for more information on [conda environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
+Then you can activate the environment with `activate NAME`. When you want to work on another project, you can deactivate by typing `deactivate NAME`. Click for more information on [conda environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
 When you are in your environment, to install django, type <br>
 `conda install django`
@@ -33,7 +34,7 @@ The solution to the error is kinda self-explanatory in the name, and a Google se
 
 And then you type again: <br>
 `django-admin startproject YOURPROJECTNAME` <br><br><br><br>
-
+<br>
 #### Explanation of the files
 * **__init__.py:** blank Python script that due to its special name lets Python know that this directory can be treated as a package.
 * **settings.py:** where you store all your project settings.
@@ -51,6 +52,22 @@ When successful, you'll see the following: `Starting development server at http:
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
-### Interlude - Adding an app to you project
+
+### Interlude - Django Project vs Django App
+* **Project:** a collection of applications and configurations that when combined together will make up the full web application.
+* **App:** created to perform a particular functionality for your entire web application, e.g. registration app, polling app, comments app, etc. You can then re-use them, or more importantly use the apps of other people.
+
+To create a simple application, type: <br>
+`python manage.py startapp YOURAPPNAME`
+
 
