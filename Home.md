@@ -75,6 +75,9 @@ To create a simple application, type: <br>
 This will create the following default folder and files: <br>
 
 <img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/new_app_default_creation.PNG" align=left>
+
+<br>
+
 #### Explanation of the files
 * **__init__.py:** blank Python script that due to its special name lets Python know that this directory can be treated as a package.
 * **admin.py:** you can register your models here which Django will then use them with Django's admin interface.
