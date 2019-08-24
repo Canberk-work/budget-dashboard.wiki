@@ -47,7 +47,7 @@ And then you type again: <br>
 #### Run your first app!
 Simply type: <br>
 `python manage.py runserver` <br> <br>
-When successful, you'll see the following: `Starting development server at [http://127.0.0.1:8000/](http://127.0.0.1:8000/)`. Go to that link and you should see something like this: <br>
+When successful, you'll see the following: `Starting development server at http://127.0.0.1:8000/`. Go to that link and you should see something like this: <br>
 <img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/successful_start_first_project.PNG" align=left>
 
 <br>
