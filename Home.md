@@ -41,13 +41,13 @@ And then you type again: <br>
 * **__init__.py:** blank Python script that due to its special name lets Python know that this directory can be treated as a package.
 * **settings.py:** where you store all your project settings.
 * **urls.py:** where you store all your URL patterns (pages of your web-app) - includes RegEx, so learn about them
-* **wsgi.py:** acts as the web server gateway interface. Helps deploying the web-app to production.
+* **wsgi.py:** acts as the webserver gateway interface. Helps to deploy the web-app to production.
 * **manage.py:** what you'll use a lot. Associates with many commands as you build the app. 
 
 #### Run your first app!
 Simply type: <br>
 `python manage.py runserver` <br> <br>
-When successful, you'll see the following: `Starting development server at http://127.0.0.1:8000/`. Go to that link and you should see something like this: <br>
+When successful, you'll see the following: `Starting development server at [http://127.0.0.1:8000/](http://127.0.0.1:8000/)`. Go to that link and you should see something like this: <br>
 <img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/successful_start_first_project.PNG" align=left>
 
 <br>
