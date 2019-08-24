@@ -1,4 +1,4 @@
-# Welcome to the budget-app wiki!
+# Welcome to the budget-dashboard wiki!
 
 ## Overview
 
