@@ -4,7 +4,7 @@
 
 
 ## Setup & Learning
-This is my first Django project, so I've used here to record my steps. Both to teach myself by repetition and also so that others can use this as guide to set-up their own Django project. It will include steps unrelated to the project itself, so skip it if you don't need to learn this bit. <br>
+This is my first Django project, so I've used here to record my steps. I wanted to teach to myself by repetition and also for others to use this as guide to set-up their own Django project. It will include steps unrelated to the project itself, so skip it if you don't need to learn this bit. <br>
 
 For customized names, I use ALLCAPS, which you should replace for your own project names. For learning, I followed [this course](https://www.udemy.com/python-and-django-full-stack-web-developer-bootcamp/). <br>
 
