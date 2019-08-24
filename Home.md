@@ -77,6 +77,13 @@ This will create the following default folder and files: <br>
 <img src="https://github.com/Canberk-work/budget-app/blob/set-up/documentation/images/new_app_default_creation.PNG" align=left>
 
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 #### Explanation of the files
 * **__init__.py:** blank Python script that due to its special name lets Python know that this directory can be treated as a package.
