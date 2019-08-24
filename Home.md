@@ -20,6 +20,9 @@ Then you can activate the environment with `activate NAME`. When you want to wor
 When you are in your environment, to install django, type <br>
 `conda install django`
 
+If you would like to install packages from a requirements.txt file: <br>
+`conda install --file requirements.txt`
+
 ### Step 2 - Creating a django project
 After activating your environment, type <br>
 `django-admin startproject YOURPROJECTNAME` <br>
